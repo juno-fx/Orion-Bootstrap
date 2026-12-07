@@ -40,7 +40,7 @@ A guided, terminal-based installer for Juno Orion. It walks you through a short 
 Download the installer and run it as root:
 
 ```
-ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/') && curl -L -o orion-bootstrap "https://github.com/juno-fx/Orion-Bootstrap/releases/latest/download/orion-bootstrap-${ARCH}" && chmod +x orion-bootstrap && sudo -E ./orion-bootstrap
+curl -fsSL https://raw.githubusercontent.com/juno-fx/Orion-Bootstrap/main/install.sh | sh
 ```
 
 ## Controls
